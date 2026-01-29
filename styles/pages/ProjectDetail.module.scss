@@ -1,0 +1,185 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.projectDetail {
+  min-height: 100vh;
+}
+
+.container {
+  @include container;
+}
+
+.backSection {
+  padding: $spacing-8 0;
+  background-color: $color-white;
+}
+
+.detailsSection {
+  padding: $spacing-20 0;
+  background-color: $color-bg-light;
+}
+
+.detailsGrid {
+  display: grid;
+  gap: $spacing-6;
+  
+  @include respond-to(sm) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  @include respond-to(md) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.detailCard {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-4;
+  padding: $spacing-6;
+  background-color: $color-white;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-sm;
+  
+  h3 {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: $color-text-secondary;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: $spacing-1;
+  }
+  
+  p {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-medium;
+    color: $color-text-primary;
+  }
+}
+
+.detailIcon {
+  width: 24px;
+  height: 24px;
+  color: $color-primary;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.beforeAfterSection {
+  padding: $spacing-20 0;
+  background-color: $color-white;
+}
+
+.sectionHeader {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto $spacing-xxl;
+
+  h2 {
+    @include heading-2;
+    margin-bottom: $spacing-md;
+  }
+
+  p {
+    @include body-large;
+    color: $color-text-secondary;
+  }
+}
+
+.descriptionSection {
+  padding: $spacing-20 0;
+  background-color: $color-bg-light;
+}
+
+.contentGrid {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.mainContent {
+  h2 {
+    @include heading-2;
+    margin-bottom: $spacing-6;
+  }
+  
+  p {
+    @include body-large;
+    color: $color-text-secondary;
+    line-height: $line-height-relaxed;
+  }
+}
+
+.highlightsSection {
+  padding: $spacing-20 0;
+  background-color: $color-white;
+}
+
+.highlightsGrid {
+  display: grid;
+  gap: $spacing-8;
+  
+  @include respond-to(md) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.highlightBox {
+  padding: $spacing-8;
+  background-color: $color-bg-light;
+  border-radius: $radius-lg;
+  
+  h3 {
+    @include heading-3;
+    margin-bottom: $spacing-6;
+    color: $color-primary;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+    li {
+      @include body-base;
+      color: $color-text-secondary;
+      padding-left: $spacing-8;
+      margin-bottom: $spacing-4;
+      position: relative;
+      
+      &:last-child {
+        margin-bottom: 0;
+      }
+      
+      &:before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: $color-primary;
+        font-weight: $font-weight-bold;
+        font-size: $font-size-xl;
+      }
+    }
+  }
+}
+
+.ctaSection {
+  padding: $spacing-20 0;
+  background: linear-gradient(135deg, $color-secondary 0%, #0f2557 100%);
+}
+
+.ctaContent {
+  text-align: center;
+  color: $color-white;
+  
+  h2 {
+    @include heading-2;
+    color: $color-white;
+    margin-bottom: $spacing-md;
+  }
+  
+  p {
+    @include body-large;
+    color: rgba($color-white, 0.9);
+    margin-bottom: $spacing-8;
+  }
+}

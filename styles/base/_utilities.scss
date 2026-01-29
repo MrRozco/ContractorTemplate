@@ -1,0 +1,120 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+// Typography Utilities
+.heading-1 {
+  @include heading-1;
+}
+
+.heading-2 {
+  @include heading-2;
+}
+
+.heading-3 {
+  @include heading-3;
+}
+
+.heading-4 {
+  @include heading-4;
+}
+
+.body-large {
+  @include body-large;
+}
+
+.body-base {
+  @include body-base;
+}
+
+.body-small {
+  @include body-small;
+}
+
+.text-primary {
+  color: $text-primary;
+}
+
+.text-secondary {
+  color: $text-secondary;
+}
+
+.text-muted {
+  color: $text-muted;
+}
+
+.text-white {
+  color: $text-white;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.font-semibold {
+  font-weight: $font-weight-semibold;
+}
+
+.font-bold {
+  font-weight: $font-weight-bold;
+}
+
+// Container
+.container {
+  @include container;
+}
+
+// Section
+.section {
+  @include section-spacing;
+}
+
+// Background Colors
+.bg-primary {
+  background-color: $bg-primary;
+}
+
+.bg-secondary {
+  background-color: $bg-secondary;
+}
+
+.bg-dark {
+  background-color: $bg-dark;
+}
+
+// Spacing Utilities
+.mb-4 {
+  margin-bottom: $spacing-4;
+}
+
+.mb-6 {
+  margin-bottom: $spacing-6;
+}
+
+.mb-8 {
+  margin-bottom: $spacing-8;
+}
+
+.mb-12 {
+  margin-bottom: $spacing-12;
+}
+
+.mt-8 {
+  margin-top: $spacing-8;
+}
+
+.mt-12 {
+  margin-top: $spacing-12;
+}
+
+// Gap Utilities
+.gap-4 {
+  gap: $spacing-4;
+}
+
+.gap-6 {
+  gap: $spacing-6;
+}
+
+.gap-8 {
+  gap: $spacing-8;
+}

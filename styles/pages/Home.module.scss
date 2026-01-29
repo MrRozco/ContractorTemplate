@@ -1,0 +1,169 @@
+@use '../../styles/abstracts/variables' as *;
+@use '../../styles/abstracts/mixins' as *;
+
+.section {
+  @include section-spacing;
+  
+  &--gray {
+    background-color: $bg-secondary;
+  }
+  
+  &--white {
+    background-color: $bg-primary;
+  }
+  
+  &--dark {
+    background-color: $color-secondary;
+    color: $text-white;
+  }
+}
+
+.container {
+  @include container;
+}
+
+.grid {
+  display: grid;
+  gap: $spacing-8;
+  
+  &--2cols {
+    grid-template-columns: 1fr;
+    
+    @include respond-to(lg) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  &--3cols {
+    grid-template-columns: 1fr;
+    
+    @include respond-to(md) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    @include respond-to(lg) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: $spacing-12;
+  
+  &__title {
+    @include heading-2;
+    margin-bottom: $spacing-4;
+  }
+  
+  &__description {
+    @include body-large;
+    color: $text-secondary;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+}
+
+.content {
+  &__title {
+    @include heading-2;
+    margin-bottom: $spacing-6;
+    
+    .highlight {
+      color: $color-primary;
+    }
+  }
+  
+  &__text {
+    @include body-large;
+    color: $text-secondary;
+    margin-bottom: $spacing-6;
+  }
+  
+  &__features {
+    @include flex-column;
+    gap: $spacing-4;
+    margin-bottom: $spacing-8;
+  }
+}
+
+.feature {
+  @include flex-start;
+  gap: $spacing-3;
+  align-items: flex-start;
+  
+  &__icon {
+    width: 24px;
+    height: 24px;
+    color: $color-primary;
+    flex-shrink: 0;
+    margin-top: $spacing-1;
+  }
+  
+  &__title {
+    font-weight: $font-weight-semibold;
+    font-size: $font-size-lg;
+    margin-bottom: $spacing-1;
+  }
+  
+  &__description {
+    color: $text-secondary;
+  }
+}
+
+.imageBox {
+  position: relative;
+  height: 384px;
+  min-height: 400px;
+  
+  @include respond-to(lg) {
+    height: 100%;
+  }
+  
+  &__wrapper {
+    @include absolute-cover;
+    background: linear-gradient(135deg, $color-primary, $color-secondary);
+    border-radius: $radius-lg;
+    overflow: hidden;
+  }
+  
+  &__image {
+    @include image-cover;
+    mix-blend-mode: overlay;
+  }
+}
+
+.cta {
+  @include section-spacing;
+  background-color: $color-secondary;
+  color: $text-white;
+  
+  &__content {
+    @include container;
+    text-align: center;
+  }
+  
+  &__title {
+    @include heading-2;
+    color: $text-white;
+    margin-bottom: $spacing-6;
+  }
+  
+  &__description {
+    @include body-large;
+    margin-bottom: $spacing-8;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  &__actions {
+    @include flex-center;
+    flex-direction: column;
+    gap: $spacing-4;
+    
+    @include respond-to(sm) {
+      flex-direction: row;
+    }
+  }
+}

@@ -1,0 +1,58 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.project-card {
+  cursor: pointer;
+  
+  &__image-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: $radius-lg;
+    margin-bottom: $spacing-4;
+    height: 256px;
+  }
+  
+  &__image {
+    @include image-cover;
+    transition: transform $transition-slow;
+  }
+  
+  &__overlay {
+    @include absolute-cover;
+    @include gradient-overlay(to top, 0.6, 0);
+  }
+  
+  &__badge {
+    position: absolute;
+    bottom: $spacing-4;
+    left: $spacing-4;
+    background-color: $color-primary;
+    color: $text-white;
+    padding: $spacing-1 $spacing-3;
+    border-radius: $radius-md;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    text-transform: capitalize;
+  }
+  
+  &__title {
+    font-size: $font-size-xl;
+    font-weight: $font-weight-bold;
+    margin-bottom: $spacing-2;
+    transition: color $transition-base;
+  }
+  
+  &__location {
+    color: $text-secondary;
+  }
+  
+  &:hover {
+    .project-card__image {
+      transform: scale(1.1);
+    }
+    
+    .project-card__title {
+      color: $color-primary;
+    }
+  }
+}

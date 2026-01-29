@@ -1,0 +1,62 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.hero {
+  position: relative;
+  height: 100vh;
+  @include flex-center;
+  background: linear-gradient(to right, $color-secondary, darken($color-secondary, 10%));
+  
+  &__overlay {
+    @include absolute-cover;
+    background-color: rgba($color-black, 0.5);
+  }
+  
+  &__background {
+    @include absolute-cover;
+    @include image-cover;
+    mix-blend-mode: overlay;
+  }
+  
+  &__content {
+    @include container;
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    color: $text-white;
+  }
+  
+  &__title {
+    @include heading-1;
+    margin-bottom: $spacing-6;
+    color: $text-white;
+  }
+  
+  &__description {
+    @include body-large;
+    margin-bottom: $spacing-8;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-4;
+    justify-content: center;
+    
+    @include respond-to(sm) {
+      flex-direction: row;
+    }
+  }
+  
+  // Medium hero variant
+  &--medium {
+    height: 400px;
+    
+    @include respond-to(md) {
+      height: 500px;
+    }
+  }
+}

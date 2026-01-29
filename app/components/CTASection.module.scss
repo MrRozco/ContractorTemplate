@@ -1,0 +1,48 @@
+@use '../../styles/abstracts/variables' as *;
+@use '../../styles/abstracts/mixins' as *;
+
+.cta {
+  @include section-spacing;
+  background-color: $color-secondary;
+  text-align: center;
+  color: $text-white;
+  
+  &__content {
+    @include container;
+    max-width: 900px;
+  }
+  
+  &__title {
+    @include heading-2;
+    color: $text-white;
+    margin-bottom: $spacing-6;
+  }
+  
+  &__description {
+    @include body-large;
+    margin-bottom: $spacing-8;
+  }
+  
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-4;
+    justify-content: center;
+    
+    @include respond-to(sm) {
+      flex-direction: row;
+    }
+  }
+  
+  &--primary {
+    background-color: $color-primary;
+  }
+  
+  &--secondary {
+    background-color: $color-secondary;
+  }
+  
+  &--dark {
+    background: linear-gradient(135deg, $color-secondary 0%, #0f2557 100%);
+  }
+}

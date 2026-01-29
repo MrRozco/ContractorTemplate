@@ -1,0 +1,18 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.filterSection {
+  padding: $spacing-xl 0;
+
+  &.white {
+    background-color: $color-white;
+  }
+
+  &.gray {
+    background-color: $color-bg-light;
+  }
+}
+
+.container {
+  @include container;
+}

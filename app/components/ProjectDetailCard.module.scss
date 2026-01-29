@@ -1,0 +1,100 @@
+@use '../../styles/abstracts/variables' as *;
+@use '../../styles/abstracts/mixins' as *;
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: white;
+  border-radius: $radius-md;
+  overflow: hidden;
+  box-shadow: $shadow-md;
+  transition: $transition-base;
+
+  &:hover {
+    box-shadow: $shadow-xl;
+
+    .image {
+      transform: scale(1.1);
+    }
+
+    .title {
+      color: $color-primary;
+    }
+  }
+}
+
+.imageWrapper {
+  position: relative;
+  height: 256px;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+  opacity: 0.6;
+}
+
+.badge {
+  position: absolute;
+  top: $spacing-4;
+  right: $spacing-4;
+}
+
+.badgeText {
+  background: $color-primary;
+  padding: $spacing-1 $spacing-3;
+  border-radius: $radius-sm;
+  color: white;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  text-transform: capitalize;
+}
+
+.content {
+  padding: $spacing-6;
+}
+
+.title {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  margin-bottom: $spacing-3;
+  transition: $transition-base;
+  color: $text-primary;
+}
+
+.description {
+  color: $text-secondary;
+  margin-bottom: $spacing-4;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-2;
+  font-size: $font-size-sm;
+  color: $color-gray-500;
+}
+
+.detail {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+}
+
+.icon {
+  :global(svg) {
+    width: 16px;
+    height: 16px;
+    color: $color-primary;
+  }
+}

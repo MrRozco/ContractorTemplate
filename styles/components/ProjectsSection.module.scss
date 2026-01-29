@@ -1,0 +1,41 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.projectsSection {
+  padding: $section-padding 0;
+
+  &.white {
+    background-color: $color-white;
+  }
+
+  &.gray {
+    background-color: $color-bg-light;
+  }
+}
+
+.container {
+  @include container;
+}
+
+.projectsGrid {
+  display: grid;
+  gap: $spacing-lg;
+
+  @include respond-to(md) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond-to(lg) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.emptyState {
+  text-align: center;
+  padding: $spacing-xxl;
+  
+  p {
+    @include body-large;
+    color: $color-text-secondary;
+  }
+}
