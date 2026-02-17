@@ -1,7 +1,7 @@
-import Hero from '../components/Hero';
-import ContactSection from '../components/ContactSection';
-import MapSection from '../components/MapSection';
-import FAQSection from '../components/FAQSection';
+import Hero from '../components/sections/Hero';
+import ContactSection from '../components/sections/ContactSection';
+import MapSection from '../components/sections/MapSection';
+import FAQSection from '../components/sections/FAQSection';
 import { hero, contactIntro, contactItems, faqs, mapUrl, faqSection } from '../../data/contact';
 
 export default function Contact() {

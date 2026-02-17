@@ -1,0 +1,37 @@
+@use '../../../../styles/abstracts/variables' as *;
+@use '../../../../styles/abstracts/mixins' as *;
+
+.section {
+  @include section-spacing;
+  
+  &--white {
+    background-color: $bg-primary;
+  }
+  
+  &--gray {
+    background-color: $bg-secondary;
+  }
+}
+
+.container {
+  @include container;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-8;
+  
+  @include respond-to(md) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  @include respond-to(lg) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.buttonWrapper {
+  text-align: center;
+  margin-top: $spacing-12;
+}

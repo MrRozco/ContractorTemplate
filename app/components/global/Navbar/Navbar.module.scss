@@ -1,0 +1,128 @@
+@use '../../../../styles/abstracts/variables' as *;
+@use '../../../../styles/abstracts/mixins' as *;
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: $z-sticky;
+  background-color: $color-white;
+  box-shadow: $shadow-md;
+  
+  &__topBar {
+    background-color: $color-secondary;
+    color: $text-white;
+    padding: $spacing-2 0;
+    display: none;
+    
+    @include respond-to(md) {
+      display: block;
+    }
+  }
+  
+  &__topContent {
+    @include container;
+    @include flex-between;
+    font-size: $font-size-sm;
+  }
+  
+  &__contact {
+    @include flex-start;
+    gap: $spacing-6;
+  }
+  
+  &__contactItem {
+    @include flex-start;
+    gap: $spacing-2;
+    transition: color $transition-base;
+    
+    :global(svg) {
+      width: 16px;
+      height: 16px;
+    }
+    
+    &:hover {
+      color: $color-primary;
+    }
+  }
+  
+  &__main {
+    padding: 0;
+  }
+  
+  &__content {
+    @include container;
+    @include flex-between;
+    height: 80px;
+  }
+  
+  &__logo {
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+  }
+  
+  &__logoPrimary {
+    color: $color-secondary;
+  }
+  
+  &__logoAccent {
+    color: $color-primary;
+  }
+  
+  &__menu {
+    @include flex-start;
+    gap: $spacing-8;
+    display: none;
+    
+    @include respond-to(md) {
+      display: flex;
+    }
+  }
+  
+  &__link {
+    color: $color-gray-700;
+    font-weight: $font-weight-semibold;
+    transition: color $transition-base;
+    
+    &:hover {
+      color: $color-primary;
+    }
+  }
+  
+  &__cta {
+    display: none;
+    
+    @include respond-to(md) {
+      display: inline-flex;
+    }
+  }
+  
+  &__mobileToggle {
+    @include flex-center;
+    background: none;
+    border: none;
+    color: $color-gray-700;
+    
+    @include respond-to(md) {
+      display: none;
+    }
+    
+    :global(svg) {
+      width: 24px;
+      height: 24px;
+    }
+  }
+  
+  &__mobileMenu {
+    padding: $spacing-4 0;
+    border-top: 1px solid $color-gray-200;
+    
+    @include respond-to(md) {
+      display: none;
+    }
+  }
+  
+  &__mobileLinks {
+    @include flex-column;
+    gap: $spacing-4;
+  }
+}

@@ -1,0 +1,62 @@
+@use '../../../../styles/abstracts/variables' as *;
+
+.featureGrid {
+  display: grid;
+  gap: $spacing-8;
+
+  &.gridTwo {
+    grid-template-columns: 1fr;
+
+    @media (min-width: $breakpoint-md) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: $breakpoint-lg) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &.gridThree {
+    grid-template-columns: 1fr;
+
+    @media (min-width: $breakpoint-md) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: $breakpoint-lg) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}
+
+.feature {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-4;
+}
+
+.iconWrapper {
+  flex-shrink: 0;
+
+  :global(svg) {
+    width: 32px;
+    height: 32px;
+    color: $color-primary;
+  }
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  margin-bottom: $spacing-2;
+  color: $text-primary;
+}
+
+.description {
+  color: $text-secondary;
+  line-height: 1.6;
+}

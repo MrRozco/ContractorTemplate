@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
-import Hero from '../../components/Hero';
-import BeforeAfterSlider from '../../components/BeforeAfterSlider';
-import Button from '../../components/Button';
+import Hero from '../../components/sections/Hero';
+import BeforeAfterSlider from '../../components/sections/BeforeAfterSlider';
+import Button from '../../components/ui/Button';
 import { ArrowLeft, MapPin, Calendar, User, Clock, Ruler, DollarSign } from 'lucide-react';
 import { projects } from '../../../data/projects';
 import styles from '../../../styles/pages/ProjectDetail.module.scss';

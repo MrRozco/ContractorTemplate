@@ -1,11 +1,11 @@
-'use client';
+ 'use client';
 
 import { useState } from 'react';
-import Hero from '../components/Hero';
-import FilterSection from '../components/FilterSection';
-import ProjectsSection from '../components/ProjectsSection';
-import Stats from '../components/Stats';
-import CTASection from '../components/CTASection';
+import Hero from '../components/sections/Hero';
+import FilterSection from '../components/sections/FilterSection';
+import ProjectsSection from '../components/sections/ProjectsSection';
+import Stats from '../components/sections/Stats';
+import CTASection from '../components/sections/CTASection';
 import { hero, filters, projects, stats, cta } from '../../data/projects';
 
 export default function Projects() {

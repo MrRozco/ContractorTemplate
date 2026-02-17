@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
-import Hero from '../components/Hero';
-import StorySection from '../components/StorySection';
-import ContentSection from '../components/ContentSection';
-import FeatureList from '../components/FeatureList';
-import TeamGrid from '../components/TeamGrid';
-import CTASection from '../components/CTASection';
+import Hero from '../components/sections/Hero';
+import StorySection from '../components/sections/StorySection';
+import ContentSection from '../components/sections/ContentSection';
+import FeatureList from '../components/sections/FeatureList';
+import TeamGrid from '../components/sections/TeamGrid';
+import CTASection from '../components/sections/CTASection';
 import { hero, companyStory, companyInfo, whyChooseUs, teamMembers, cta } from '../../data/about';
 
 export const metadata: Metadata = {

@@ -1,0 +1,260 @@
+//==============================================================================
+// 🎨 WEBSITE IDENTITY & BRANDING CONFIGURATION
+//==============================================================================
+// This file controls the visual identity of your entire website.
+// You can easily customize colors, fonts, buttons, and spacing here.
+// Changes made to this file will automatically update throughout the site.
+//
+// 💡 TIP: Only edit values to the RIGHT of the colon (:)
+//       Example: $brand-primary-color: #f59e0b;  ← Change this color value
+//==============================================================================
+
+
+//==============================================================================
+// 1️⃣ BRAND COLORS
+//==============================================================================
+// These are your main brand colors that appear throughout the website.
+// Use a color picker tool (like Google "color picker") to choose colors.
+//------------------------------------------------------------------------------
+
+// 🎨 PRIMARY COLOR - Your main brand color (used for buttons, links, highlights)
+$brand-primary-color: #f59e0b;          // Current: Orange
+$brand-primary-light: #fbbf24;          // Lighter version (for hovers)
+$brand-primary-dark: #d97706;           // Darker version (for accents)
+
+// 🎨 SECONDARY COLOR - Your secondary brand color (used for sections, accents)
+$brand-secondary-color: #1e3a8a;        // Current: Dark Blue
+$brand-secondary-light: #3b82f6;        // Lighter version
+$brand-secondary-dark: #1e40af;         // Darker version
+
+// 🎨 ACCENT COLOR - Additional accent color (used for special highlights)
+$brand-accent-color: #0ea5e9;           // Current: Sky Blue
+$brand-accent-light: #38bdf8;           // Lighter version
+$brand-accent-dark: #0284c7;            // Darker version
+
+
+//==============================================================================
+// 2️⃣ TEXT COLORS
+//==============================================================================
+// Control the color of text throughout your website
+//------------------------------------------------------------------------------
+
+$brand-text-primary: #1a1a1a;           // Main text color (paragraphs, content)
+$brand-text-secondary: #6b7280;         // Secondary text (descriptions, captions)
+$brand-text-muted: #9ca3af;             // Muted text (less important info)
+$brand-text-white: #ffffff;             // White text (for dark backgrounds)
+
+
+//==============================================================================
+// 3️⃣ BACKGROUND COLORS
+//==============================================================================
+// These control the background colors used in different sections
+//------------------------------------------------------------------------------
+
+$brand-bg-primary: #ffffff;             // Main background (usually white)
+$brand-bg-secondary: #f9fafb;           // Secondary background (light gray)
+$brand-bg-dark: #111827;                // Dark background (for contrast sections)
+
+
+//==============================================================================
+// 4️⃣ TYPOGRAPHY (FONTS)
+//==============================================================================
+// Control which fonts are used on your website
+//------------------------------------------------------------------------------
+
+// 📝 FONT FAMILIES
+// To use custom fonts:
+// 1. Add font files to your project
+// 2. Replace the font name below
+// Common examples: 'Roboto', 'Open Sans', 'Montserrat', 'Poppins', 'Lato'
+
+$brand-font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+// ↑ Font used for normal text (paragraphs, descriptions)
+
+$brand-font-heading: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+// ↑ Font used for titles and headings
+
+
+// 📏 FONT SIZES
+// These control how big or small text appears on your site
+// Values are in "rem" units (1rem = 16px by default)
+//------------------------------------------------------------------------------
+
+$brand-text-tiny: 0.75rem;              // 12px - Very small text
+$brand-text-small: 0.875rem;            // 14px - Small text
+$brand-text-normal: 1rem;               // 16px - Normal body text
+$brand-text-medium: 1.125rem;           // 18px - Slightly larger
+$brand-text-large: 1.25rem;             // 20px - Large text
+$brand-text-xlarge: 1.5rem;             // 24px - Extra large
+$brand-text-xxlarge: 1.875rem;          // 30px - Very large
+$brand-text-huge: 2.25rem;              // 36px - Huge headings
+$brand-text-massive: 3rem;              // 48px - Massive headings
+$brand-text-giant: 3.75rem;             // 60px - Giant headings
+$brand-text-mega: 4.5rem;               // 72px - Mega headings
+
+
+// ✍️ FONT WEIGHTS
+// Control how bold or light your text appears
+// 400 = Normal, 500 = Medium, 600 = Semi-bold, 700 = Bold
+//------------------------------------------------------------------------------
+
+$brand-text-weight-normal: 400;         // Regular text weight
+$brand-text-weight-medium: 500;         // Medium weight
+$brand-text-weight-semibold: 600;       // Semi-bold weight
+$brand-text-weight-bold: 700;           // Bold weight
+
+
+//==============================================================================
+// 5️⃣ BUTTON STYLES
+//==============================================================================
+// Customize how your buttons look throughout the site
+//------------------------------------------------------------------------------
+
+// 🎯 BUTTON SIZES
+// Choose from: small, medium, large
+//------------------------------------------------------------------------------
+
+// Small buttons
+$brand-button-small-padding-vertical: 0.5rem;      // 8px top/bottom
+$brand-button-small-padding-horizontal: 1rem;      // 16px left/right
+$brand-button-small-font-size: 0.875rem;           // 14px text
+
+// Medium buttons (default)
+$brand-button-medium-padding-vertical: 0.75rem;    // 12px top/bottom
+$brand-button-medium-padding-horizontal: 1.5rem;   // 24px left/right
+$brand-button-medium-font-size: 1rem;              // 16px text
+
+// Large buttons
+$brand-button-large-padding-vertical: 1rem;        // 16px top/bottom
+$brand-button-large-padding-horizontal: 2rem;      // 32px left/right
+$brand-button-large-font-size: 1.125rem;           // 18px text
+
+
+// 🎨 BUTTON COLORS
+//------------------------------------------------------------------------------
+
+// Primary button (main action buttons)
+$brand-button-primary-bg: $brand-primary-color;
+$brand-button-primary-text: #ffffff;
+$brand-button-primary-hover-bg: $brand-primary-dark;
+
+// Secondary button
+$brand-button-secondary-bg: $brand-secondary-color;
+$brand-button-secondary-text: #ffffff;
+$brand-button-secondary-hover-bg: $brand-secondary-dark;
+
+// Outline button (border only)
+$brand-button-outline-border: $brand-primary-color;
+$brand-button-outline-text: $brand-primary-color;
+$brand-button-outline-hover-bg: $brand-primary-color;
+$brand-button-outline-hover-text: #ffffff;
+
+
+// 🔲 BUTTON SHAPE
+// Control how rounded your buttons are
+//------------------------------------------------------------------------------
+
+$brand-button-roundness: 0.5rem;        // Medium roundness (8px)
+// Other options you could try:
+// 0.25rem = Slightly rounded (4px)
+// 1rem = Very rounded (16px)
+// 9999px = Fully rounded (pill shape)
+
+
+//==============================================================================
+// 6️⃣ SPACING & LAYOUT
+//==============================================================================
+// Control the space between elements on your website
+// Values are in "rem" units (1rem = 16px)
+//------------------------------------------------------------------------------
+
+$brand-space-tiny: 0.25rem;             // 4px - Tiny space
+$brand-space-small: 0.5rem;             // 8px - Small space
+$brand-space-normal: 1rem;              // 16px - Normal space
+$brand-space-medium: 1.5rem;            // 24px - Medium space
+$brand-space-large: 2rem;               // 32px - Large space
+$brand-space-xlarge: 3rem;              // 48px - Extra large space
+$brand-space-huge: 4rem;                // 64px - Huge space
+$brand-space-massive: 5rem;             // 80px - Massive space (sections)
+
+
+//==============================================================================
+// 7️⃣ BORDER RADIUS (ROUNDNESS)
+//==============================================================================
+// Control how rounded corners appear on cards, images, and other elements
+//------------------------------------------------------------------------------
+
+$brand-roundness-small: 0.25rem;        // 4px - Slightly rounded
+$brand-roundness-medium: 0.375rem;      // 6px - Medium rounded
+$brand-roundness-large: 0.5rem;         // 8px - More rounded
+$brand-roundness-xlarge: 0.75rem;       // 12px - Extra rounded
+$brand-roundness-xxlarge: 1rem;         // 16px - Very rounded
+$brand-roundness-full: 9999px;          // Fully rounded (circles)
+
+
+//==============================================================================
+// 8️⃣ SHADOWS
+//==============================================================================
+// Control the shadow effects on elements
+// These add depth and make elements appear to "float"
+//------------------------------------------------------------------------------
+
+$brand-shadow-subtle: 0 1px 2px 0 rgba(0, 0, 0, 0.05);                                          // Very light shadow
+$brand-shadow-normal: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);   // Normal shadow
+$brand-shadow-medium: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); // Medium shadow
+$brand-shadow-large: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); // Large shadow
+$brand-shadow-huge: 0 25px 50px -12px rgba(0, 0, 0, 0.25);                                      // Huge shadow
+
+
+//==============================================================================
+// 9️⃣ ANIMATION SPEED
+//==============================================================================
+// Control how fast transitions and animations happen
+// Values are in milliseconds (ms) - 1000ms = 1 second
+//------------------------------------------------------------------------------
+
+$brand-animation-fast: 150ms;           // Quick animations (150ms)
+$brand-animation-normal: 300ms;         // Normal speed (300ms)
+$brand-animation-slow: 500ms;           // Slow animations (500ms)
+
+
+//==============================================================================
+// 🔟 SECTION SPACING
+//==============================================================================
+// Control the vertical spacing between major sections of your website
+//------------------------------------------------------------------------------
+
+$brand-section-padding: 5rem;           // 80px - Space between sections
+
+
+//==============================================================================
+// ⚙️ ADVANCED SETTINGS
+//==============================================================================
+// These settings are for more advanced customization
+//------------------------------------------------------------------------------
+
+// Container width (maximum width of content)
+$brand-container-max-width: 1280px;     // Maximum width of content area
+$brand-container-padding: 1rem;         // Padding on sides of container
+
+// Z-index layers (controls what appears on top of what)
+$brand-layer-dropdown: 1000;
+$brand-layer-sticky: 1020;
+$brand-layer-fixed: 1030;
+$brand-layer-modal-backdrop: 1040;
+$brand-layer-modal: 1050;
+$brand-layer-popover: 1060;
+$brand-layer-tooltip: 1070;
+
+
+//==============================================================================
+// END OF CONFIGURATION
+//==============================================================================
+// ✅ You've reached the end of the configuration file!
+// All changes made above will automatically apply throughout your website.
+//
+// 💾 Remember to SAVE this file after making changes.
+//
+// 🔄 If you don't see changes, try refreshing your browser or restarting
+//    the development server.
+//==============================================================================

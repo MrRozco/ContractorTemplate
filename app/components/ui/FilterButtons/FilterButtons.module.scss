@@ -1,0 +1,33 @@
+@use '../../../../styles/abstracts/variables' as *;
+@use '../../../../styles/abstracts/mixins' as *;
+
+.filterContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: $spacing-4;
+}
+
+.filterButton {
+  padding: $spacing-2 $spacing-6;
+  border-radius: $radius-md;
+  font-weight: $font-weight-semibold;
+  transition: $transition-base;
+  border: none;
+  cursor: pointer;
+  background: $color-gray-100;
+  color: $color-gray-700;
+
+  &:hover {
+    background: $color-gray-200;
+  }
+
+  &.active {
+    background: $color-primary;
+    color: white;
+
+    &:hover {
+      background: darken($color-primary, 5%);
+    }
+  }
+}

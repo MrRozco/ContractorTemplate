@@ -1,13 +1,13 @@
 'use client';
 
 import { ArrowRight } from 'lucide-react';
-import Hero from './components/Hero';
-import Stats from './components/Stats';
-import Button from './components/Button';
-import InfoSection from './components/InfoSection';
-import ServicesGrid from './components/ServicesGrid';
-import ProjectsGrid from './components/ProjectsGrid';
-import CTASection from './components/CTASection';
+import Hero from './components/sections/Hero';
+import Stats from './components/sections/Stats';
+import Button from './components/ui/Button';
+import InfoSection from './components/sections/InfoSection';
+import ServicesGrid from './components/sections/ServicesGrid';
+import ProjectsGrid from './components/sections/ProjectsGrid';
+import CTASection from './components/sections/CTASection';
 import { stats, services, featuredProjects, aboutPreview, hero, cta } from '../data/home';
 
 export default function Home() {

@@ -128,18 +128,19 @@
 }
 
 // Button Mixins
+// Now using Identity System variables for easy customization
 @mixin button-base {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: $spacing-3 $spacing-6;
+  padding: $button-medium-padding-y $button-medium-padding-x;
   font-weight: $font-weight-semibold;
-  border-radius: $radius-md;
+  border-radius: $button-border-radius;
   transition: all $transition-base;
   cursor: pointer;
   border: none;
   text-decoration: none;
-  font-size: $font-size-base;
+  font-size: $button-medium-font-size;
   
   &:disabled {
     opacity: 0.5;
@@ -149,39 +150,44 @@
 
 @mixin button-primary {
   @include button-base;
-  background-color: $color-primary;
-  color: $color-white;
+  background-color: $button-primary-bg;
+  color: $button-primary-text;
   
   &:hover:not(:disabled) {
-    background-color: $color-primary-dark;
+    background-color: $button-primary-hover-bg;
   }
 }
 
 @mixin button-secondary {
   @include button-base;
-  background-color: $color-secondary;
-  color: $color-white;
+  background-color: $button-secondary-bg;
+  color: $button-secondary-text;
   
   &:hover:not(:disabled) {
-    background-color: $color-secondary-dark;
+    background-color: $button-secondary-hover-bg;
   }
 }
 
 @mixin button-outline {
   @include button-base;
   background-color: transparent;
-  color: $color-white;
-  border: 2px solid $color-white;
+  color: $button-outline-text;
+  border: 2px solid $button-outline-border;
   
   &:hover:not(:disabled) {
-    background-color: $color-white;
-    color: $color-secondary;
+    background-color: $button-outline-hover-bg;
+    color: $button-outline-hover-text;
   }
 }
 
 @mixin button-large {
-  padding: $spacing-4 $spacing-8;
-  font-size: $font-size-lg;
+  padding: $button-large-padding-y $button-large-padding-x;
+  font-size: $button-large-font-size;
+}
+
+@mixin button-small {
+  padding: $button-small-padding-y $button-small-padding-x;
+  font-size: $button-small-font-size;
 }
 
 // Card Component

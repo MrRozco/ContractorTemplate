@@ -1,0 +1,55 @@
+@use '../../../../styles/abstracts/variables' as *;
+@use '../../../../styles/abstracts/mixins' as *;
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-6;
+}
+
+.infoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-4;
+}
+
+.iconBox {
+  width: 48px;
+  height: 48px;
+  background: rgba($color-primary, 0.1);
+  border-radius: $radius-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  :global(svg) {
+    width: 24px;
+    height: 24px;
+    color: $color-primary;
+  }
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  font-weight: $font-weight-semibold;
+  font-size: $font-size-lg;
+  margin-bottom: $spacing-1;
+  color: $text-primary;
+}
+
+.details {
+  color: $text-secondary;
+
+  :global(a) {
+    color: inherit;
+    transition: $transition-base;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+}

@@ -1,0 +1,180 @@
+//==============================================================================
+// 🔗 THEME BRIDGE
+//==============================================================================
+// This file connects your easy-to-edit theme configuration to the website.
+// 
+// ⚠️ IMPORTANT: You should NOT need to edit this file!
+//    To customize your website, edit the "_theme-config.scss" file instead.
+//
+// This file automatically translates your theme settings into technical
+// variables that the website uses.
+//==============================================================================
+
+@use 'theme-config' as theme;
+
+//==============================================================================
+// Mapping Theme Config to Technical Variables
+//==============================================================================
+
+// Colors
+$color-primary: theme.$brand-primary-color;
+$color-primary-light: theme.$brand-primary-light;
+$color-primary-dark: theme.$brand-primary-dark;
+
+$color-secondary: theme.$brand-secondary-color;
+$color-secondary-light: theme.$brand-secondary-light;
+$color-secondary-dark: theme.$brand-secondary-dark;
+
+$color-accent: theme.$brand-accent-color;
+$color-accent-light: theme.$brand-accent-light;
+$color-accent-dark: theme.$brand-accent-dark;
+
+// Neutral Colors (Auto-generated - you can override in theme-config if needed)
+$color-white: #ffffff;
+$color-black: #000000;
+$color-gray-50: #f9fafb;
+$color-gray-100: #f3f4f6;
+$color-gray-200: #e5e7eb;
+$color-gray-300: #d1d5db;
+$color-gray-400: #9ca3af;
+$color-gray-500: #6b7280;
+$color-gray-600: #4b5563;
+$color-gray-700: #374151;
+$color-gray-800: #1f2937;
+$color-gray-900: #111827;
+
+// Background Colors
+$bg-primary: theme.$brand-bg-primary;
+$bg-secondary: theme.$brand-bg-secondary;
+$bg-dark: theme.$brand-bg-dark;
+$color-bg-light: theme.$brand-bg-secondary;
+
+// Text Colors
+$text-primary: theme.$brand-text-primary;
+$text-secondary: theme.$brand-text-secondary;
+$text-muted: theme.$brand-text-muted;
+$text-white: theme.$brand-text-white;
+$color-text-primary: theme.$brand-text-primary;
+$color-text-secondary: theme.$brand-text-secondary;
+
+// Typography
+$font-family-base: theme.$brand-font-body;
+$font-family-heading: theme.$brand-font-heading;
+
+// Font Sizes
+$font-size-xs: theme.$brand-text-tiny;
+$font-size-sm: theme.$brand-text-small;
+$font-size-base: theme.$brand-text-normal;
+$font-size-lg: theme.$brand-text-medium;
+$font-size-xl: theme.$brand-text-large;
+$font-size-2xl: theme.$brand-text-xlarge;
+$font-size-3xl: theme.$brand-text-xxlarge;
+$font-size-4xl: theme.$brand-text-huge;
+$font-size-5xl: theme.$brand-text-massive;
+$font-size-6xl: theme.$brand-text-giant;
+$font-size-7xl: theme.$brand-text-mega;
+
+// Font Weights
+$font-weight-normal: theme.$brand-text-weight-normal;
+$font-weight-medium: theme.$brand-text-weight-medium;
+$font-weight-semibold: theme.$brand-text-weight-semibold;
+$font-weight-bold: theme.$brand-text-weight-bold;
+
+// Line Heights
+$line-height-tight: 1.25;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.75;
+
+// Spacing
+$spacing-1: theme.$brand-space-tiny;
+$spacing-2: theme.$brand-space-small;
+$spacing-3: 0.75rem;
+$spacing-4: theme.$brand-space-normal;
+$spacing-5: 1.25rem;
+$spacing-6: theme.$brand-space-medium;
+$spacing-8: theme.$brand-space-large;
+$spacing-10: 2.5rem;
+$spacing-12: theme.$brand-space-xlarge;
+$spacing-16: theme.$brand-space-huge;
+$spacing-20: theme.$brand-space-massive;
+$spacing-24: 6rem;
+
+// Spacing Aliases
+$spacing-xs: theme.$brand-space-small;
+$spacing-sm: theme.$brand-space-normal;
+$spacing-md: theme.$brand-space-medium;
+$spacing-lg: theme.$brand-space-large;
+$spacing-xl: theme.$brand-space-xlarge;
+$spacing-xxl: theme.$brand-space-huge;
+
+// Section Spacing
+$section-padding: theme.$brand-section-padding;
+
+// Border Radius
+$radius-sm: theme.$brand-roundness-small;
+$radius-md: theme.$brand-roundness-medium;
+$radius-lg: theme.$brand-roundness-large;
+$radius-xl: theme.$brand-roundness-xlarge;
+$radius-2xl: theme.$brand-roundness-xxlarge;
+$radius-full: theme.$brand-roundness-full;
+
+// Shadows
+$shadow-sm: theme.$brand-shadow-subtle;
+$shadow-md: theme.$brand-shadow-normal;
+$shadow-lg: theme.$brand-shadow-medium;
+$shadow-xl: theme.$brand-shadow-large;
+$shadow-2xl: theme.$brand-shadow-huge;
+
+// Transitions
+$transition-fast: theme.$brand-animation-fast ease-in-out;
+$transition-base: theme.$brand-animation-normal ease-in-out;
+$transition-slow: theme.$brand-animation-slow ease-in-out;
+
+// Breakpoints (responsive design - usually don't need to change)
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+$breakpoint-2xl: 1536px;
+
+// Container
+$container-max-width: theme.$brand-container-max-width;
+$container-padding: theme.$brand-container-padding;
+
+// Z-index
+$z-dropdown: theme.$brand-layer-dropdown;
+$z-sticky: theme.$brand-layer-sticky;
+$z-fixed: theme.$brand-layer-fixed;
+$z-modal-backdrop: theme.$brand-layer-modal-backdrop;
+$z-modal: theme.$brand-layer-modal;
+$z-popover: theme.$brand-layer-popover;
+$z-tooltip: theme.$brand-layer-tooltip;
+
+// Button Variables
+$button-primary-bg: theme.$brand-button-primary-bg;
+$button-primary-text: theme.$brand-button-primary-text;
+$button-primary-hover-bg: theme.$brand-button-primary-hover-bg;
+
+$button-secondary-bg: theme.$brand-button-secondary-bg;
+$button-secondary-text: theme.$brand-button-secondary-text;
+$button-secondary-hover-bg: theme.$brand-button-secondary-hover-bg;
+
+$button-outline-border: theme.$brand-button-outline-border;
+$button-outline-text: theme.$brand-button-outline-text;
+$button-outline-hover-bg: theme.$brand-button-outline-hover-bg;
+$button-outline-hover-text: theme.$brand-button-outline-hover-text;
+
+$button-border-radius: theme.$brand-button-roundness;
+
+// Button sizes
+$button-small-padding-y: theme.$brand-button-small-padding-vertical;
+$button-small-padding-x: theme.$brand-button-small-padding-horizontal;
+$button-small-font-size: theme.$brand-button-small-font-size;
+
+$button-medium-padding-y: theme.$brand-button-medium-padding-vertical;
+$button-medium-padding-x: theme.$brand-button-medium-padding-horizontal;
+$button-medium-font-size: theme.$brand-button-medium-font-size;
+
+$button-large-padding-y: theme.$brand-button-large-padding-vertical;
+$button-large-padding-x: theme.$brand-button-large-padding-horizontal;
+$button-large-font-size: theme.$brand-button-large-font-size;
